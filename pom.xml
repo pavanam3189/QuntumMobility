@@ -12,20 +12,20 @@
   <name>QuntumMobility</name>
     <url>http://maven.apache.org</url>
 
-  <properties>
-    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <maven.compiler.source>25</maven.compiler.source>
-    <maven.compiler.target>25</maven.compiler.target>
-      <restassuredVersion>6.0.0</restassuredVersion>
-      <testngVersion>7.12.0</testngVersion>
-      <jacksonVerion>3.1.0</jacksonVerion>
-      <gsonVersion>2.13.2</gsonVersion>
-      <extentVersion>5.1.2</extentVersion>
-      <javafakerVersion>1.0.2</javafakerVersion>
-      <lombokVersion>1.18.44</lombokVersion>
-      <apacheCommonLangVersion>3.20.0</apacheCommonLangVersion>
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <maven.compiler.source>26</maven.compiler.source>
+        <maven.compiler.target>26</maven.compiler.target>
+        <restassuredVersion>6.0.0</restassuredVersion>
+        <testngVersion>7.12.0</testngVersion>
+        <jacksonVerion>3.1.0</jacksonVerion>
+        <gsonVersion>2.13.2</gsonVersion>
+        <extentVersion>5.1.2</extentVersion>
+        <javafakerVersion>1.0.2</javafakerVersion>
+        <lombokVersion>1.18.44</lombokVersion>
+        <apacheCommonLangVersion>3.20.0</apacheCommonLangVersion>
 
-  </properties>
+    </properties>
 
   <dependencies>
 
